@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# SSH keys — NEVER commit these
+ssh/id_*
+ssh/*.pub
+ssh/known_hosts*
+ssh/google_compute_engine*
+
+# Editor backups
+*.backup
+*.swp
+*~
+
+# Homebrew lock
+Brewfile.lock.json

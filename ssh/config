@@ -1,0 +1,8 @@
+# SSH Config
+# Copy this to ~/.ssh/config on a new machine
+# Make sure to update IdentityFile paths as needed
+
+Host 10.93.2.3
+    HostName 10.93.2.3
+    IdentityFile ~/.ssh/google_compute_engine
+    User kdwivedi
